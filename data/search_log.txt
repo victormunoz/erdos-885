@@ -1,0 +1,3 @@
+N candidates 421235, pairs 44108985
+best triple intersection found: 5
+done
